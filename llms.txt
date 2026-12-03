@@ -31,6 +31,27 @@
   - [따끈따끈 지킴이](https://wlfmghzm-dotcom.github.io/sahoe-game/games/t3a7.html): A 개념 체험. 군고구마는 따뜻하게, 아이스크림은 차갑게! 통에서 열이 새는 곳(주황 화살표)을 보고 단열재·뚜껑·양산 가운데 알맞은 것을 골라 막아요.
   - [무엇을 막을까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/t3b7.html): B 떠올리기 연습. 생활 속 단열을 전도·대류·복사 중 무엇을 막는지에 따라 나눠 담아요.
 
+## 3-2 과학 (아이스크림미디어) 4. 감염병과 건강한 생활
+
+- [주제 1 생활 속 감염병을 찾아라! (교과서 92~93쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-3-2-4-1.html): 꼬마 보건실, 감염병일까
+  - [꼬마 보건실](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4a1.html): A 개념 체험. 보건실에 온 친구의 증상 그림을 보고 병원체 때문에 생긴 병(감염병)이면 침대로, 다친 것이면 치료 의자로 보내요. 이어서 증상에 맞는 감염병 이름표를 붙이고, 마지막엔 뒤집힌 이름표를 기억해서 찾아요.
+  - [감염병일까](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4b1.html): B 떠올리기 연습. 아픈 모습 카드를 감염병과 감염병이 아닌 것으로 나눠 담아요.
+- [주제 2 감염병은 왜 위험할까? (교과서 94~95쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-3-2-4-2.html): 퍼지는 속도, 유행하면
+  - [퍼지는 속도](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4a2.html): A 개념 체험. 아픈 사람이 길로 이어진 사람에게 하루마다 병을 옮겨요. 모자란 예방 접종 방패를 어느 사람에게 놓을지 골라, 모여 사는 마을·기차와 비행기로 이어진 마을에서 많은 사람을 지켜요.
+  - [유행하면](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4b2.html): B 떠올리기 연습. 감염병이 유행할 때 생기는 일을 내 몸, 다른 사람, 우리 사회로 나눠 담아요.
+- [주제 3 손을 통한 감염 과정 알아보기 (교과서 96쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-3-2-4-3.html): 반짝 장갑 악수, 손이 옮겨요
+  - [반짝 장갑 악수](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4a3.html): A 개념 체험. 악수 선을 따라가 형광 로션(병원체)이 묻었을 장갑을 골라 자외선 손전등을 비춰요. 손전등이 모자라서 직접 악수·건너건너·악수 순서를 따져야 해요.
+  - [손이 옮겨요](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4b3.html): B 떠올리기 연습. 손과 관련된 행동을 병원체가 옮겨 가는 행동과 막는 행동으로 나눠 담아요.
+- [주제 4 감염병에는 어떻게 걸릴까? (교과서 97~99쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-3-2-4-4.html): 병원체 길 탐정, 어떤 길로
+  - [병원체 길 탐정](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4a4.html): A 개념 체험. 교실·식당·놀이터 장면을 보고 병원체가 친구의 눈·코·입까지 어떤 길(비말·접촉·침·공기·물)로 왔는지 길 카드를 골라 놓아요. 마지막엔 옷소매로 가리거나 손을 씻어 길이 없는 칸은 비워 두며 습관이 길을 연다는 것을 봐요.
+  - [어떤 길로](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4b4.html): B 떠올리기 연습. 감염되는 모습을 비말, 접촉, 공기를 통한 감염으로 나눠 담아요.
+- [주제 5 건강을 지키는 감염병 예방 수칙 (교과서 100~105쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-3-2-4-5.html): 예방 수칙 방패, 두 가지 방패
+  - [예방 수칙 방패](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4a5.html): A 개념 체험. 손·기침·한 그릇·물·방 공기·유행 장면으로 다가오는 병원체를 보고 알맞은 예방 수칙 물건(비누·휴지·개인 접시·끓인 물·창문·마스크)을 놓아 막고, 휴식·운동·골고루·예방 접종으로 몸을 튼튼하게 해요.
+  - [두 가지 방패](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4b5.html): B 떠올리기 연습. 예방 수칙을 병원체를 막거나 없애는 방법과 건강 관리 방법으로 나눠 담아요.
+- [주제 6 나는야 감염병 명탐정! 역학 조사관 (교과서 106~107쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/sci-3-2-4-6.html): 감염병 명탐정, 감염병 정리
+  - [감염병 명탐정](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4a6.html): A 개념 체험. 역학 조사관이 되어 아픈 친구와 같은 곳·같은 때에 있었던 사람을 찾아 '검사·쉬기' 표를 붙여요. 표는 하나만 남아서 다른 때 온 사람에게 붙이면 진짜 만난 사람을 놓쳐요. 마지막엔 아픈 친구들이 모두 함께 있던 곳을 돋보기로 찾아요.
+  - [감염병 정리](https://wlfmghzm-dotcom.github.io/sahoe-game/games/v4b6.html): B 떠올리기 연습. 단원에서 배운 것을 감염병 이름, 감염 과정, 예방 수칙으로 나눠 담아요.
+
 ## 4-2 사회 (아이스크림미디어) 3. 다양한 환경과 삶의 모습
 
 - [1-1 자연환경과 인문환경 (교과서 109~110쪽)](https://wlfmghzm-dotcom.github.io/sahoe-game/lessons/4-2-3-1.html): 시간 되감기 카메라, 자연일까 사람일까
